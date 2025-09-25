@@ -127,8 +127,7 @@ const App = () => {
     setMoney(newMoney);
   };
 
-  const totalStrength = calcTotal(team).strength;
-  const totalAgility = calcTotal(team).agility;
+  const { strength: totalStrength, agility: totalAgility } = calcTotal(team);
 
   return (
     <>
